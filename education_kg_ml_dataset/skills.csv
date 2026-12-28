@@ -1,0 +1,9 @@
+skill_id,skill_name,skill_category
+SKL01,Programming,Technical
+SKL02,Problem Solving,Cognitive
+SKL03,Data Analysis,Technical
+SKL04,Database Design,Technical
+SKL05,Machine Learning,Technical
+SKL06,Networking,Technical
+SKL07,Software Testing,Technical
+SKL08,Technical Writing,Communication

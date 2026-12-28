@@ -1,0 +1,866 @@
+student_id,resource_id,recommendation_score,missing_skills_covered,coverage_percentage,popularity_score,graph_importance_score,covered_skill_ids,recommendation_reason,resource_name,resource_type
+STU0001,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0001,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0001,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0002,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0003,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0003,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0004,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0004,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0004,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0005,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0005,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0005,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0006,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0007,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0007,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0008,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0008,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0009,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0010,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0011,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0012,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0012,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0013,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0014,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0015,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0015,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0015,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0018,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0018,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0018,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0019,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0020,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0020,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0020,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0021,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0021,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0022,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0022,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0023,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0023,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0024,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0024,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0025,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0025,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0026,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0027,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0027,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0028,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0029,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0029,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0029,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0030,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0030,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0030,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0030,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0031,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0031,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0032,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0032,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0033,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0034,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0034,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0035,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0035,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0035,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0036,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0036,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0036,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0036,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0037,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0037,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0037,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0038,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0038,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0038,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0039,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0039,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0039,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0042,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0042,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0043,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0044,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0044,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0045,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0045,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0046,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0046,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0048,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0048,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0049,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0050,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0050,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0050,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0051,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0051,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0052,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0052,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0053,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0053,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0054,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0054,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0055,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0055,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0057,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0057,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0057,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0058,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0058,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0059,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0059,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0060,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0061,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0061,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0062,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0063,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0063,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0064,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0065,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0065,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0066,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0066,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0066,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0066,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0066,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0067,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0067,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0067,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0068,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0068,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0069,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0069,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0069,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0069,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0069,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0070,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0070,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0071,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0071,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0072,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0073,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0073,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0074,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0075,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0075,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0075,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0076,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0077,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0078,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0078,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0078,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0079,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0079,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0080,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0081,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0082,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0083,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0084,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0085,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0085,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0086,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0086,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0086,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0087,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0087,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0087,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0088,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0089,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0090,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0090,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0091,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0091,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0092,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0092,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0093,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0093,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0093,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0094,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0096,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0096,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0097,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0097,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0099,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0100,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0100,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0101,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0102,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0102,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0102,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0103,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0104,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0104,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0105,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0105,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0106,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0107,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0108,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0109,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0109,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0110,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0110,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0110,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0111,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0111,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0113,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0113,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0113,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0114,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0115,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0115,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0116,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0116,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0117,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0117,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0117,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0118,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0118,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0119,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0120,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0120,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0121,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0121,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0122,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0122,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0125,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0125,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0125,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0126,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0126,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0127,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0128,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0129,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0129,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0130,RES03,73.33,2,66.67,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0130,RES04,44.09,1,33.33,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0130,RES02,43.63,1,33.33,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0130,RES07,41.63,1,33.33,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0130,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0131,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0131,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0132,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0133,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0133,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0135,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0136,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0136,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0138,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0138,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0139,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0139,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0140,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0140,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0140,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0141,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0144,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0144,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0144,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0145,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0145,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0145,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0145,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0146,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0147,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0147,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0149,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0149,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0150,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0150,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0150,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0152,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0153,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0154,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0154,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0154,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0155,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0156,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0156,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0157,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0157,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0157,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0158,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0158,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0158,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0159,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0159,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0159,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0159,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0160,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0161,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0161,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0161,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0163,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0163,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0164,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0164,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0164,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0165,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0165,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0165,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0167,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0167,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0168,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0169,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0170,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0170,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0171,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0172,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0173,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0173,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0174,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0174,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0174,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0175,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0177,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0178,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0178,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0179,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0179,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0179,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0179,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0180,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0180,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0180,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0181,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0182,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0184,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0185,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0185,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0186,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0186,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0186,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0186,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0187,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0187,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0187,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0189,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0189,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0191,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0191,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0192,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0192,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0193,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0193,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0194,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0195,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0196,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0196,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0197,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0198,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0198,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0198,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0200,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0200,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0201,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0201,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0201,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0202,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0202,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0202,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0203,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0203,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0204,RES03,73.33,2,66.67,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0204,RES04,44.09,1,33.33,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0204,RES02,43.63,1,33.33,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0204,RES07,41.63,1,33.33,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0204,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0205,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0206,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0206,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0207,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0207,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0208,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0209,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0209,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0210,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0210,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0211,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0212,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0213,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0213,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0215,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0216,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0217,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0218,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0218,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0218,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0218,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0219,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0219,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0220,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0220,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0220,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0222,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0223,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0223,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0224,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0224,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0225,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0225,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0227,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0227,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0229,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0230,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0232,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0233,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0234,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0234,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0235,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0236,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0237,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0237,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0238,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0238,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0239,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0240,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0240,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0240,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0241,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0241,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0243,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0243,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0244,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0244,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0245,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0245,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0246,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0246,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0247,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0247,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0248,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0249,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0250,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0251,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0251,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0251,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0251,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0252,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0253,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0254,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0255,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0256,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0256,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0257,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0257,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0259,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0260,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0260,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0260,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0261,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0262,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0262,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0262,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0263,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0263,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0265,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0266,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0266,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0267,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0267,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0267,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0268,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0268,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0270,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0270,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0271,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0272,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0272,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0274,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0275,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0275,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0275,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0275,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0276,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0276,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0276,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0276,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0277,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0277,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0278,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0279,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0279,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0282,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0282,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0283,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0284,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0284,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0285,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0286,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0286,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0287,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0287,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0287,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0288,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0288,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0288,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0288,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0289,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0290,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0290,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0291,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0292,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0292,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0293,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0294,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0294,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0296,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0296,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0297,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0297,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0297,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0297,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0299,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0300,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0300,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0300,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0302,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0304,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0305,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0306,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0306,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0306,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0306,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0307,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0307,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0307,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0307,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0307,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0308,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0309,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0309,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0310,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0310,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0311,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0311,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0312,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0313,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0313,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0313,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0313,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0315,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0315,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0316,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0317,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0317,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0318,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0319,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0319,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0320,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0321,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0321,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0321,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0322,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0323,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0323,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0323,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0324,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0324,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0325,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0326,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0326,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0327,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0328,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0328,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0330,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0331,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0331,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0332,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0333,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0334,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0334,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0335,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0336,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0338,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0338,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0339,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0340,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0340,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0341,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0341,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0342,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0342,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0343,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0344,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0344,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0344,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0345,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0345,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0345,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0346,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0346,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0347,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0347,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0348,RES03,73.33,2,66.67,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0348,RES04,44.09,1,33.33,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0348,RES02,43.63,1,33.33,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0348,RES07,41.63,1,33.33,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0348,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0350,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0350,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0350,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0351,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0351,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0351,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0352,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0353,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0354,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0355,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0355,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0355,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0355,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0355,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0356,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0356,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0358,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0359,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0359,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0359,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0360,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0360,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0361,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0361,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0362,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0363,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0363,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0364,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0364,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0364,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0364,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0364,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0365,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0365,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0367,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0367,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0368,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0369,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0369,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0370,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0371,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0371,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0371,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0372,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0372,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0373,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0373,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0374,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0374,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0376,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0377,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0379,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0379,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0379,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0380,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0380,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0381,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0381,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0381,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0382,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0382,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0383,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0383,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0384,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0385,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0386,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0386,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0387,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0387,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0388,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0388,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0388,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0388,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0388,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0390,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0391,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0392,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0392,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0393,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0393,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0393,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0394,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0394,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0395,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0396,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0396,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0397,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0398,RES03,73.33,2,66.67,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0398,RES04,44.09,1,33.33,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0398,RES02,43.63,1,33.33,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0398,RES07,41.63,1,33.33,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0398,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0399,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0399,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0399,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0400,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0400,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0401,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0401,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0403,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0403,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0405,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0405,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0406,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0406,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0407,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0407,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0407,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0407,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0407,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0408,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0408,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0408,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0409,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0410,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0410,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0411,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0412,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0412,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0412,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0413,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0413,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0415,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0415,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0416,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0417,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0417,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0418,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0418,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0419,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0419,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0420,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0420,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0421,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0422,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0422,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0423,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0423,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0423,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0424,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0425,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0425,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0426,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0426,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0426,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0427,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0428,RES08,95.03,2,100.0,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0428,RES01,58.45,1,50.0,92.24,92.29,['SKL03'],Covers missing skills: Data Analysis,Research Papers,Research
+STU0429,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0431,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0431,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0431,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0432,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0432,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0433,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0434,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0434,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0434,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0435,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0436,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0437,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0437,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0438,RES03,73.33,2,66.67,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0438,RES04,44.09,1,33.33,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0438,RES02,43.63,1,33.33,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0438,RES07,41.63,1,33.33,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0438,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0439,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0439,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0441,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0442,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0442,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0444,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0444,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0445,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0445,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0448,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0448,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0449,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0449,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0450,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0450,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0451,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0451,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0452,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0453,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0454,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0455,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0455,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0455,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0456,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0456,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0456,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0457,RES01,71.78,2,66.67,92.24,92.29,"['SKL03', 'SKL07']","Covers missing skills: Data Analysis, Software Testing",Research Papers,Research
+STU0457,RES08,68.36,2,66.67,75.34,74.52,"['SKL03', 'SKL06']","Covers missing skills: Data Analysis, Networking",E-Books,Reference
+STU0457,RES04,44.09,1,33.33,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0458,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0458,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0458,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0459,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0459,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0460,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0460,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0461,RES03,100.0,2,100.0,100.0,100.0,"['SKL01', 'SKL05']","Covers missing skills: Programming, Machine Learning",Online Tutorials,Digital
+STU0461,RES04,57.42,1,50.0,87.21,86.77,['SKL05'],Covers missing skills: Machine Learning,Coding Exercises,Practical
+STU0461,RES02,56.96,1,50.0,85.39,83.12,['SKL05'],Covers missing skills: Machine Learning,Practice Tests,Assessment
+STU0461,RES07,54.96,1,50.0,75.34,73.27,['SKL05'],Covers missing skills: Machine Learning,Lecture Notes,Reference
+STU0462,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0463,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0463,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0464,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0465,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0467,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0467,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0468,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0470,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0471,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0472,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0473,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0473,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0473,RES06,41.12,1,33.33,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0474,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0476,RES05,98.16,2,100.0,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0476,RES02,56.96,1,50.0,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0476,RES07,54.96,1,50.0,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0476,RES06,54.45,1,50.0,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0477,RES06,94.45,1,100.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0478,RES05,71.49,2,66.67,90.87,90.53,"['SKL02', 'SKL04']","Covers missing skills: Problem Solving, Database Design",Video Lectures,Video
+STU0478,RES02,43.63,1,33.33,85.39,83.12,['SKL02'],Covers missing skills: Problem Solving,Practice Tests,Assessment
+STU0478,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0478,RES07,41.63,1,33.33,75.34,73.27,['SKL02'],Covers missing skills: Problem Solving,Lecture Notes,Reference
+STU0478,RES06,41.12,1,33.33,71.69,74.01,['SKL02'],Covers missing skills: Problem Solving,Case Studies,Applied
+STU0479,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0480,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0480,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0481,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0482,RES03,46.67,1,33.33,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0482,RES05,44.82,1,33.33,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0482,RES08,41.69,1,33.33,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0483,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0484,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0484,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0485,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0485,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0486,RES01,98.45,1,100.0,92.24,92.29,['SKL07'],Covers missing skills: Software Testing,Research Papers,Research
+STU0486,RES04,97.42,1,100.0,87.21,86.77,['SKL07'],Covers missing skills: Software Testing,Coding Exercises,Practical
+STU0487,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0488,RES03,100.0,1,100.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0489,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0489,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0490,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0490,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0491,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0491,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0492,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0492,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0493,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0493,RES08,55.03,1,50.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0494,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference
+STU0495,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0495,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0496,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0496,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0497,RES05,98.16,1,100.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0498,RES03,60.0,1,50.0,100.0,100.0,['SKL01'],Covers missing skills: Programming,Online Tutorials,Digital
+STU0498,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0499,RES05,58.16,1,50.0,90.87,90.53,['SKL04'],Covers missing skills: Database Design,Video Lectures,Video
+STU0499,RES06,54.45,1,50.0,71.69,74.01,['SKL08'],Covers missing skills: Technical Writing,Case Studies,Applied
+STU0500,RES08,95.03,1,100.0,75.34,74.52,['SKL06'],Covers missing skills: Networking,E-Books,Reference

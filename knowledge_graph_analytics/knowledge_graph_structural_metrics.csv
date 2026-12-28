@@ -1,0 +1,10 @@
+Metric,Value
+Total_Nodes,521.0
+Total_Edges,2016.0
+Node_Types,4.0
+Relationship_Types,4.0
+Connected_Components_Undirected,1.0
+Graph_Density_Directed,0.007441311088144101
+Average_Degree,7.7389635316698655
+Average_In_Degree,3.8694817658349328
+Average_Out_Degree,3.8694817658349328

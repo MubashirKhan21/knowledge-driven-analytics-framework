@@ -1,0 +1,501 @@
+student_id,program,study_year
+STU0001,Computer Engineering,2
+STU0002,AI & Data Science,3
+STU0003,Information Technology,4
+STU0004,Information Technology,4
+STU0005,Information Technology,2
+STU0006,AI & Data Science,3
+STU0007,Computer Engineering,3
+STU0008,AI & Data Science,2
+STU0009,Computer Engineering,2
+STU0010,Computer Engineering,2
+STU0011,Information Technology,4
+STU0012,AI & Data Science,4
+STU0013,AI & Data Science,4
+STU0014,AI & Data Science,4
+STU0015,AI & Data Science,4
+STU0016,AI & Data Science,2
+STU0017,Information Technology,4
+STU0018,Computer Engineering,2
+STU0019,AI & Data Science,3
+STU0020,Information Technology,3
+STU0021,Information Technology,3
+STU0022,Information Technology,2
+STU0023,Computer Engineering,2
+STU0024,AI & Data Science,4
+STU0025,AI & Data Science,2
+STU0026,Information Technology,2
+STU0027,Information Technology,4
+STU0028,AI & Data Science,2
+STU0029,Information Technology,4
+STU0030,Information Technology,4
+STU0031,Information Technology,3
+STU0032,Computer Engineering,2
+STU0033,Computer Engineering,2
+STU0034,Information Technology,2
+STU0035,AI & Data Science,3
+STU0036,Computer Engineering,2
+STU0037,AI & Data Science,3
+STU0038,AI & Data Science,2
+STU0039,Computer Engineering,3
+STU0040,Information Technology,2
+STU0041,Computer Engineering,4
+STU0042,AI & Data Science,2
+STU0043,AI & Data Science,2
+STU0044,Information Technology,2
+STU0045,Computer Engineering,4
+STU0046,AI & Data Science,2
+STU0047,Information Technology,3
+STU0048,AI & Data Science,3
+STU0049,AI & Data Science,3
+STU0050,AI & Data Science,4
+STU0051,AI & Data Science,4
+STU0052,Computer Engineering,3
+STU0053,Information Technology,4
+STU0054,Information Technology,2
+STU0055,Information Technology,4
+STU0056,Computer Engineering,3
+STU0057,Information Technology,4
+STU0058,Computer Engineering,4
+STU0059,AI & Data Science,4
+STU0060,AI & Data Science,4
+STU0061,AI & Data Science,3
+STU0062,AI & Data Science,2
+STU0063,Information Technology,3
+STU0064,AI & Data Science,2
+STU0065,Information Technology,4
+STU0066,Computer Engineering,2
+STU0067,AI & Data Science,2
+STU0068,Information Technology,2
+STU0069,Computer Engineering,3
+STU0070,Information Technology,3
+STU0071,AI & Data Science,4
+STU0072,Computer Engineering,3
+STU0073,Information Technology,2
+STU0074,Computer Engineering,2
+STU0075,AI & Data Science,2
+STU0076,Information Technology,3
+STU0077,Computer Engineering,4
+STU0078,Computer Engineering,3
+STU0079,Information Technology,4
+STU0080,AI & Data Science,2
+STU0081,AI & Data Science,2
+STU0082,Information Technology,4
+STU0083,Computer Engineering,2
+STU0084,AI & Data Science,2
+STU0085,Information Technology,3
+STU0086,AI & Data Science,4
+STU0087,Computer Engineering,4
+STU0088,Computer Engineering,2
+STU0089,AI & Data Science,4
+STU0090,AI & Data Science,4
+STU0091,Information Technology,4
+STU0092,AI & Data Science,4
+STU0093,AI & Data Science,2
+STU0094,Information Technology,4
+STU0095,AI & Data Science,2
+STU0096,Computer Engineering,4
+STU0097,Computer Engineering,3
+STU0098,AI & Data Science,4
+STU0099,Information Technology,3
+STU0100,Computer Engineering,3
+STU0101,AI & Data Science,3
+STU0102,Computer Engineering,4
+STU0103,AI & Data Science,4
+STU0104,Computer Engineering,2
+STU0105,AI & Data Science,4
+STU0106,AI & Data Science,3
+STU0107,AI & Data Science,2
+STU0108,Information Technology,3
+STU0109,Information Technology,4
+STU0110,AI & Data Science,4
+STU0111,Computer Engineering,4
+STU0112,AI & Data Science,3
+STU0113,Information Technology,4
+STU0114,Information Technology,3
+STU0115,Information Technology,4
+STU0116,Information Technology,3
+STU0117,Computer Engineering,2
+STU0118,Computer Engineering,2
+STU0119,Computer Engineering,2
+STU0120,Computer Engineering,2
+STU0121,Information Technology,3
+STU0122,AI & Data Science,3
+STU0123,Information Technology,2
+STU0124,Information Technology,3
+STU0125,AI & Data Science,3
+STU0126,Information Technology,2
+STU0127,Computer Engineering,3
+STU0128,AI & Data Science,3
+STU0129,Information Technology,3
+STU0130,Information Technology,3
+STU0131,Information Technology,4
+STU0132,Information Technology,2
+STU0133,Computer Engineering,3
+STU0134,Information Technology,3
+STU0135,AI & Data Science,2
+STU0136,Computer Engineering,4
+STU0137,Information Technology,2
+STU0138,Computer Engineering,2
+STU0139,Information Technology,4
+STU0140,Information Technology,4
+STU0141,AI & Data Science,4
+STU0142,Computer Engineering,4
+STU0143,Computer Engineering,4
+STU0144,Information Technology,3
+STU0145,AI & Data Science,4
+STU0146,AI & Data Science,2
+STU0147,Computer Engineering,3
+STU0148,Computer Engineering,3
+STU0149,AI & Data Science,4
+STU0150,Computer Engineering,4
+STU0151,AI & Data Science,3
+STU0152,Computer Engineering,3
+STU0153,AI & Data Science,2
+STU0154,Computer Engineering,4
+STU0155,Information Technology,3
+STU0156,Information Technology,3
+STU0157,Computer Engineering,4
+STU0158,Information Technology,3
+STU0159,Information Technology,2
+STU0160,AI & Data Science,2
+STU0161,AI & Data Science,2
+STU0162,Information Technology,4
+STU0163,Information Technology,2
+STU0164,Information Technology,2
+STU0165,Information Technology,3
+STU0166,AI & Data Science,4
+STU0167,Computer Engineering,3
+STU0168,Computer Engineering,4
+STU0169,Information Technology,4
+STU0170,Computer Engineering,2
+STU0171,Computer Engineering,4
+STU0172,Computer Engineering,3
+STU0173,AI & Data Science,3
+STU0174,AI & Data Science,2
+STU0175,AI & Data Science,3
+STU0176,Information Technology,4
+STU0177,AI & Data Science,3
+STU0178,Computer Engineering,2
+STU0179,AI & Data Science,3
+STU0180,Information Technology,4
+STU0181,AI & Data Science,4
+STU0182,Computer Engineering,2
+STU0183,Information Technology,4
+STU0184,AI & Data Science,4
+STU0185,Information Technology,2
+STU0186,Information Technology,4
+STU0187,Computer Engineering,3
+STU0188,Information Technology,3
+STU0189,Computer Engineering,3
+STU0190,Computer Engineering,4
+STU0191,AI & Data Science,4
+STU0192,Information Technology,4
+STU0193,Information Technology,4
+STU0194,Information Technology,4
+STU0195,AI & Data Science,2
+STU0196,Computer Engineering,2
+STU0197,Information Technology,4
+STU0198,Computer Engineering,3
+STU0199,Information Technology,2
+STU0200,AI & Data Science,2
+STU0201,Information Technology,3
+STU0202,AI & Data Science,3
+STU0203,Information Technology,2
+STU0204,AI & Data Science,2
+STU0205,Information Technology,2
+STU0206,Computer Engineering,3
+STU0207,AI & Data Science,2
+STU0208,AI & Data Science,3
+STU0209,Computer Engineering,3
+STU0210,AI & Data Science,3
+STU0211,Computer Engineering,4
+STU0212,AI & Data Science,3
+STU0213,AI & Data Science,4
+STU0214,Information Technology,4
+STU0215,AI & Data Science,4
+STU0216,Computer Engineering,4
+STU0217,Computer Engineering,3
+STU0218,Computer Engineering,3
+STU0219,Information Technology,2
+STU0220,AI & Data Science,3
+STU0221,Computer Engineering,2
+STU0222,Information Technology,4
+STU0223,AI & Data Science,4
+STU0224,Computer Engineering,2
+STU0225,AI & Data Science,4
+STU0226,Computer Engineering,2
+STU0227,AI & Data Science,4
+STU0228,Information Technology,2
+STU0229,Information Technology,3
+STU0230,Computer Engineering,3
+STU0231,Information Technology,4
+STU0232,AI & Data Science,3
+STU0233,Computer Engineering,4
+STU0234,AI & Data Science,4
+STU0235,Information Technology,2
+STU0236,AI & Data Science,4
+STU0237,Information Technology,4
+STU0238,Information Technology,3
+STU0239,Computer Engineering,4
+STU0240,Information Technology,4
+STU0241,Computer Engineering,4
+STU0242,Information Technology,4
+STU0243,Computer Engineering,3
+STU0244,Information Technology,2
+STU0245,Information Technology,4
+STU0246,Computer Engineering,3
+STU0247,AI & Data Science,3
+STU0248,Information Technology,2
+STU0249,AI & Data Science,2
+STU0250,Computer Engineering,2
+STU0251,Computer Engineering,4
+STU0252,Information Technology,2
+STU0253,Computer Engineering,2
+STU0254,Computer Engineering,4
+STU0255,Information Technology,3
+STU0256,Computer Engineering,3
+STU0257,AI & Data Science,4
+STU0258,Computer Engineering,3
+STU0259,Computer Engineering,2
+STU0260,Information Technology,4
+STU0261,AI & Data Science,2
+STU0262,Computer Engineering,3
+STU0263,Computer Engineering,4
+STU0264,AI & Data Science,4
+STU0265,AI & Data Science,3
+STU0266,Information Technology,4
+STU0267,Information Technology,3
+STU0268,Information Technology,3
+STU0269,Information Technology,2
+STU0270,Information Technology,3
+STU0271,Computer Engineering,3
+STU0272,Computer Engineering,4
+STU0273,Computer Engineering,2
+STU0274,AI & Data Science,4
+STU0275,Information Technology,4
+STU0276,Information Technology,4
+STU0277,Information Technology,3
+STU0278,AI & Data Science,2
+STU0279,Computer Engineering,2
+STU0280,Computer Engineering,4
+STU0281,Computer Engineering,4
+STU0282,Information Technology,3
+STU0283,AI & Data Science,2
+STU0284,Information Technology,2
+STU0285,Information Technology,3
+STU0286,AI & Data Science,3
+STU0287,Computer Engineering,2
+STU0288,Information Technology,4
+STU0289,Information Technology,3
+STU0290,Information Technology,2
+STU0291,AI & Data Science,2
+STU0292,Computer Engineering,3
+STU0293,AI & Data Science,4
+STU0294,Computer Engineering,4
+STU0295,Information Technology,3
+STU0296,Information Technology,2
+STU0297,AI & Data Science,4
+STU0298,Information Technology,3
+STU0299,Computer Engineering,2
+STU0300,Computer Engineering,3
+STU0301,Information Technology,2
+STU0302,AI & Data Science,2
+STU0303,Computer Engineering,3
+STU0304,AI & Data Science,4
+STU0305,Information Technology,4
+STU0306,Computer Engineering,4
+STU0307,Computer Engineering,3
+STU0308,Information Technology,2
+STU0309,Computer Engineering,3
+STU0310,Computer Engineering,4
+STU0311,Information Technology,2
+STU0312,AI & Data Science,4
+STU0313,Computer Engineering,4
+STU0314,Computer Engineering,2
+STU0315,Computer Engineering,4
+STU0316,Information Technology,4
+STU0317,AI & Data Science,2
+STU0318,AI & Data Science,2
+STU0319,AI & Data Science,3
+STU0320,AI & Data Science,4
+STU0321,Computer Engineering,2
+STU0322,Computer Engineering,3
+STU0323,Information Technology,2
+STU0324,AI & Data Science,3
+STU0325,AI & Data Science,3
+STU0326,Computer Engineering,2
+STU0327,Computer Engineering,4
+STU0328,Computer Engineering,4
+STU0329,Computer Engineering,4
+STU0330,Information Technology,2
+STU0331,Information Technology,2
+STU0332,Information Technology,2
+STU0333,Computer Engineering,3
+STU0334,AI & Data Science,2
+STU0335,Information Technology,4
+STU0336,AI & Data Science,4
+STU0337,AI & Data Science,4
+STU0338,Computer Engineering,2
+STU0339,Computer Engineering,2
+STU0340,AI & Data Science,4
+STU0341,Information Technology,2
+STU0342,Computer Engineering,3
+STU0343,Information Technology,4
+STU0344,Information Technology,2
+STU0345,AI & Data Science,2
+STU0346,Computer Engineering,2
+STU0347,AI & Data Science,2
+STU0348,AI & Data Science,2
+STU0349,Computer Engineering,4
+STU0350,Computer Engineering,3
+STU0351,Information Technology,4
+STU0352,Computer Engineering,4
+STU0353,Computer Engineering,4
+STU0354,Information Technology,2
+STU0355,AI & Data Science,2
+STU0356,AI & Data Science,4
+STU0357,Computer Engineering,2
+STU0358,AI & Data Science,2
+STU0359,Computer Engineering,4
+STU0360,AI & Data Science,4
+STU0361,AI & Data Science,4
+STU0362,AI & Data Science,4
+STU0363,Computer Engineering,2
+STU0364,AI & Data Science,4
+STU0365,Computer Engineering,4
+STU0366,Information Technology,4
+STU0367,Information Technology,4
+STU0368,Computer Engineering,4
+STU0369,Computer Engineering,3
+STU0370,AI & Data Science,2
+STU0371,Information Technology,3
+STU0372,Information Technology,2
+STU0373,Information Technology,2
+STU0374,Information Technology,2
+STU0375,AI & Data Science,4
+STU0376,Computer Engineering,3
+STU0377,AI & Data Science,3
+STU0378,AI & Data Science,4
+STU0379,Information Technology,3
+STU0380,Computer Engineering,3
+STU0381,Computer Engineering,2
+STU0382,AI & Data Science,4
+STU0383,AI & Data Science,3
+STU0384,Computer Engineering,2
+STU0385,Computer Engineering,4
+STU0386,Computer Engineering,4
+STU0387,Computer Engineering,2
+STU0388,AI & Data Science,2
+STU0389,AI & Data Science,2
+STU0390,Computer Engineering,2
+STU0391,AI & Data Science,2
+STU0392,Computer Engineering,4
+STU0393,Information Technology,3
+STU0394,Information Technology,4
+STU0395,AI & Data Science,4
+STU0396,AI & Data Science,3
+STU0397,Computer Engineering,3
+STU0398,Computer Engineering,2
+STU0399,Computer Engineering,2
+STU0400,Computer Engineering,3
+STU0401,AI & Data Science,2
+STU0402,AI & Data Science,2
+STU0403,Computer Engineering,2
+STU0404,AI & Data Science,4
+STU0405,Information Technology,3
+STU0406,Information Technology,4
+STU0407,Information Technology,3
+STU0408,Computer Engineering,2
+STU0409,AI & Data Science,3
+STU0410,Computer Engineering,2
+STU0411,Computer Engineering,4
+STU0412,Computer Engineering,2
+STU0413,Computer Engineering,3
+STU0414,Computer Engineering,4
+STU0415,Computer Engineering,3
+STU0416,AI & Data Science,3
+STU0417,AI & Data Science,3
+STU0418,Computer Engineering,4
+STU0419,Computer Engineering,2
+STU0420,Information Technology,3
+STU0421,AI & Data Science,4
+STU0422,AI & Data Science,3
+STU0423,AI & Data Science,3
+STU0424,Information Technology,2
+STU0425,Information Technology,2
+STU0426,Computer Engineering,4
+STU0427,AI & Data Science,3
+STU0428,AI & Data Science,2
+STU0429,Computer Engineering,3
+STU0430,AI & Data Science,3
+STU0431,Computer Engineering,3
+STU0432,AI & Data Science,4
+STU0433,AI & Data Science,2
+STU0434,Computer Engineering,3
+STU0435,Information Technology,3
+STU0436,Computer Engineering,4
+STU0437,Information Technology,2
+STU0438,AI & Data Science,2
+STU0439,Computer Engineering,3
+STU0440,Information Technology,3
+STU0441,AI & Data Science,4
+STU0442,Computer Engineering,3
+STU0443,Computer Engineering,4
+STU0444,Information Technology,3
+STU0445,Information Technology,2
+STU0446,Information Technology,2
+STU0447,Computer Engineering,4
+STU0448,AI & Data Science,2
+STU0449,Information Technology,4
+STU0450,Computer Engineering,2
+STU0451,AI & Data Science,2
+STU0452,AI & Data Science,2
+STU0453,Information Technology,3
+STU0454,Computer Engineering,3
+STU0455,Information Technology,4
+STU0456,Information Technology,3
+STU0457,Computer Engineering,3
+STU0458,Information Technology,3
+STU0459,AI & Data Science,4
+STU0460,Computer Engineering,3
+STU0461,AI & Data Science,2
+STU0462,Computer Engineering,3
+STU0463,AI & Data Science,4
+STU0464,Information Technology,2
+STU0465,Computer Engineering,4
+STU0466,AI & Data Science,3
+STU0467,Computer Engineering,3
+STU0468,Information Technology,2
+STU0469,Computer Engineering,4
+STU0470,AI & Data Science,2
+STU0471,AI & Data Science,2
+STU0472,AI & Data Science,3
+STU0473,Information Technology,3
+STU0474,Information Technology,3
+STU0475,Information Technology,2
+STU0476,AI & Data Science,2
+STU0477,AI & Data Science,2
+STU0478,Computer Engineering,3
+STU0479,Information Technology,3
+STU0480,Computer Engineering,3
+STU0481,Computer Engineering,3
+STU0482,AI & Data Science,4
+STU0483,Computer Engineering,3
+STU0484,AI & Data Science,3
+STU0485,Information Technology,3
+STU0486,Computer Engineering,3
+STU0487,Information Technology,3
+STU0488,Information Technology,2
+STU0489,AI & Data Science,2
+STU0490,Information Technology,4
+STU0491,AI & Data Science,3
+STU0492,AI & Data Science,3
+STU0493,AI & Data Science,2
+STU0494,Information Technology,3
+STU0495,Computer Engineering,3
+STU0496,Information Technology,3
+STU0497,Computer Engineering,3
+STU0498,Information Technology,3
+STU0499,AI & Data Science,4
+STU0500,Information Technology,3

@@ -1,0 +1,5 @@
+Relationship,Edge_Count,Unique_Sources,Unique_Targets,Source_Types,Target_Types
+ENROLLED_IN,500,500,5,Student,Course
+ACCESSES,1485,500,8,Student,LearningResource
+COVERS,15,5,8,Course,Skill
+SUPPORTS,16,8,8,LearningResource,Skill

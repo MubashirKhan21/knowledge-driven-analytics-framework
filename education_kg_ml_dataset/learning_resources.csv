@@ -1,0 +1,9 @@
+resource_id,resource_name,resource_type
+RES01,Research Papers,Research
+RES02,Practice Tests,Assessment
+RES03,Online Tutorials,Digital
+RES04,Coding Exercises,Practical
+RES05,Video Lectures,Video
+RES06,Case Studies,Applied
+RES07,Lecture Notes,Reference
+RES08,E-Books,Reference

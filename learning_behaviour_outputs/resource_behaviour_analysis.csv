@@ -1,0 +1,9 @@
+resource_id,resource_name,resource_type,Total_Accesses,Unique_Students,Average_Accesses,Maximum_Accesses
+RES03,Online Tutorials,Digital,1406,219,6.420091324200913,12
+RES01,Research Papers,Research,1381,202,6.836633663366337,12
+RES05,Video Lectures,Video,1295,199,6.507537688442211,12
+RES04,Coding Exercises,Practical,1279,191,6.696335078534031,12
+RES02,Practice Tests,Assessment,1217,187,6.508021390374331,12
+RES08,E-Books,Reference,1047,165,6.345454545454546,12
+RES07,Lecture Notes,Reference,1045,165,6.333333333333333,12
+RES06,Case Studies,Applied,959,157,6.10828025477707,12

@@ -1,0 +1,501 @@
+student_id,predicted_final_score,performance_category,skill_coverage_percentage,missing_skill_count,engagement_category,academic_support_priority,priority_level
+STU0057,44.19,Needs Improvement,0.0,3,Low Resource Activity,77.9,High
+STU0075,46.43,Needs Improvement,0.0,3,Low Resource Activity,76.78,High
+STU0473,48.51,Needs Improvement,0.0,3,Low Resource Activity,75.74,High
+STU0201,48.92,Needs Improvement,0.0,3,Low Resource Activity,75.54,High
+STU0438,49.61,Needs Improvement,0.0,3,Low Resource Activity,75.19,High
+STU0174,49.93,Needs Improvement,0.0,3,Low Resource Activity,75.04,High
+STU0371,52.83,Moderate,0.0,3,Low Resource Activity,73.59,High
+STU0350,53.24,Moderate,0.0,3,Low Resource Activity,73.38,High
+STU0345,53.3,Moderate,0.0,3,Low Resource Activity,73.35,High
+STU0240,53.68,Moderate,0.0,3,Low Resource Activity,73.16,High
+STU0300,53.85,Moderate,0.0,3,Low Resource Activity,73.08,High
+STU0262,53.93,Moderate,0.0,3,Low Resource Activity,73.04,High
+STU0431,54.34,Moderate,0.0,3,Low Resource Activity,72.83,High
+STU0379,54.49,Moderate,0.0,3,Low Resource Activity,72.76,High
+STU0029,55.27,Moderate,0.0,3,Low Resource Activity,72.36,High
+STU0140,55.48,Moderate,0.0,3,Low Resource Activity,72.26,High
+STU0287,55.62,Moderate,0.0,3,Low Resource Activity,72.19,High
+STU0398,55.72,Moderate,0.0,3,Low Resource Activity,72.14,High
+STU0164,56.17,Moderate,0.0,3,Low Resource Activity,71.91,High
+STU0078,59.07,Moderate,0.0,3,Low Resource Activity,70.46,High
+STU0423,59.26,Moderate,0.0,3,Low Resource Activity,70.37,High
+STU0364,59.46,Moderate,0.0,3,Low Resource Activity,70.27,High
+STU0267,60.3,Moderate,0.0,3,Low Resource Activity,69.85,High
+STU0093,60.61,Moderate,0.0,3,Low Resource Activity,69.69,High
+STU0307,60.81,Moderate,0.0,3,Low Resource Activity,69.6,High
+STU0351,61.27,Moderate,0.0,3,Low Resource Activity,69.36,High
+STU0187,61.38,Moderate,0.0,3,Low Resource Activity,69.31,High
+STU0399,61.49,Moderate,0.0,3,Low Resource Activity,69.26,High
+STU0344,61.92,Moderate,0.0,3,Low Resource Activity,69.04,High
+STU0348,62.14,Moderate,0.0,3,Low Resource Activity,68.93,High
+STU0321,62.59,Moderate,0.0,3,Low Resource Activity,68.7,High
+STU0087,62.8,Moderate,0.0,3,Low Resource Activity,68.6,High
+STU0408,64.2,Moderate,0.0,3,Low Resource Activity,67.9,High
+STU0117,64.96,Moderate,0.0,3,Low Resource Activity,67.52,High
+STU0150,65.72,Moderate,0.0,3,Low Resource Activity,67.14,High
+STU0457,65.92,Moderate,0.0,3,Low Resource Activity,67.04,High
+STU0130,66.96,Moderate,0.0,3,Low Resource Activity,66.52,High
+STU0367,47.12,Needs Improvement,33.33,2,Low Resource Activity,66.44,High
+STU0412,67.14,Moderate,0.0,3,Low Resource Activity,66.43,High
+STU0144,68.22,Moderate,0.0,3,Low Resource Activity,65.89,High
+STU0204,68.46,Moderate,0.0,3,Low Resource Activity,65.77,High
+STU0161,68.78,Moderate,0.0,3,Low Resource Activity,65.61,High
+STU0066,68.99,Moderate,0.0,3,Low Resource Activity,65.5,High
+STU0341,49.38,Needs Improvement,33.33,2,Low Resource Activity,65.31,High
+STU0407,69.53,Moderate,0.0,3,Low Resource Activity,65.24,High
+STU0037,69.58,Moderate,0.0,3,Low Resource Activity,65.21,High
+STU0198,69.71,Moderate,0.0,3,Low Resource Activity,65.15,High
+STU0243,51.34,Moderate,33.33,2,Low Resource Activity,64.33,High
+STU0323,71.58,Moderate,0.0,3,Low Resource Activity,64.21,High
+STU0422,51.83,Moderate,33.33,2,Low Resource Activity,64.09,High
+STU0425,52.05,Moderate,33.33,2,Low Resource Activity,63.98,High
+STU0331,52.31,Moderate,33.33,2,Low Resource Activity,63.85,High
+STU0282,52.34,Moderate,33.33,2,Low Resource Activity,63.83,High
+STU0147,52.59,Moderate,33.33,2,Low Resource Activity,63.71,High
+STU0268,52.63,Moderate,33.33,2,Low Resource Activity,63.69,High
+STU0189,52.84,Moderate,33.33,2,Low Resource Activity,63.58,High
+STU0038,73.02,Moderate,0.0,3,Low Resource Activity,63.49,High
+STU0053,53.11,Moderate,33.33,2,Low Resource Activity,63.45,High
+STU0480,53.3,Moderate,33.33,2,Low Resource Activity,63.35,High
+STU0170,54.12,Moderate,33.33,2,Low Resource Activity,62.94,High
+STU0068,54.17,Moderate,33.33,2,Low Resource Activity,62.92,High
+STU0369,54.23,Moderate,33.33,2,Low Resource Activity,62.89,High
+STU0338,55.08,Moderate,33.33,2,Low Resource Activity,62.46,High
+STU0382,55.71,Moderate,33.33,2,Low Resource Activity,62.15,High
+STU0193,55.8,Moderate,33.33,2,Low Resource Activity,62.1,High
+STU0139,56.47,Moderate,33.33,2,Low Resource Activity,61.77,High
+STU0206,56.62,Moderate,33.33,2,Low Resource Activity,61.69,High
+STU0492,56.84,Moderate,33.33,2,Low Resource Activity,61.58,High
+STU0306,56.92,Moderate,33.33,2,Low Resource Activity,61.54,High
+STU0246,57.19,Moderate,33.33,2,Low Resource Activity,61.41,High
+STU0297,57.51,Moderate,33.33,2,Low Resource Activity,61.25,High
+STU0405,57.58,Moderate,33.33,2,Low Resource Activity,61.21,High
+STU0279,57.69,Moderate,33.33,2,Low Resource Activity,61.16,High
+STU0403,57.83,Moderate,33.33,2,Low Resource Activity,61.09,High
+STU0476,57.97,Moderate,33.33,2,Low Resource Activity,61.02,High
+STU0396,58.13,Moderate,33.33,2,Low Resource Activity,60.94,High
+STU0400,58.18,Moderate,33.33,2,Low Resource Activity,60.91,High
+STU0225,58.46,Moderate,33.33,2,Low Resource Activity,60.77,High
+STU0439,58.48,Moderate,33.33,2,Low Resource Activity,60.76,High
+STU0030,58.7,Moderate,33.33,2,Low Resource Activity,60.65,High
+STU0179,58.78,Moderate,33.33,2,Low Resource Activity,60.61,High
+STU0050,79.01,High,0.0,3,Low Resource Activity,60.5,High
+STU0165,39.13,Needs Improvement,0.0,3,Moderate Resource Activity,60.44,High
+STU0149,59.37,Moderate,33.33,2,Low Resource Activity,60.32,High
+STU0372,59.4,Moderate,33.33,2,Low Resource Activity,60.3,High
+STU0275,59.97,Moderate,33.33,2,Low Resource Activity,60.02,High
+STU0122,60.12,Moderate,33.33,2,Low Resource Activity,59.94,Medium
+STU0129,60.69,Moderate,33.33,2,Low Resource Activity,59.66,Medium
+STU0310,60.81,Moderate,33.33,2,Low Resource Activity,59.6,Medium
+STU0359,41.16,Needs Improvement,0.0,3,Moderate Resource Activity,59.42,Medium
+STU0386,61.86,Moderate,33.33,2,Low Resource Activity,59.07,Medium
+STU0445,62.63,Moderate,33.33,2,Low Resource Activity,58.69,Medium
+STU0086,42.66,Needs Improvement,0.0,3,Moderate Resource Activity,58.67,Medium
+STU0207,62.76,Moderate,33.33,2,Low Resource Activity,58.62,Medium
+STU0116,63.07,Moderate,33.33,2,Low Resource Activity,58.47,Medium
+STU0420,63.15,Moderate,33.33,2,Low Resource Activity,58.43,Medium
+STU0392,63.4,Moderate,33.33,2,Low Resource Activity,58.3,Medium
+STU0387,63.71,Moderate,33.33,2,Low Resource Activity,58.15,Medium
+STU0373,64.13,Moderate,33.33,2,Low Resource Activity,57.94,Medium
+STU0277,64.58,Moderate,33.33,2,Low Resource Activity,57.71,Medium
+STU0101,45.03,Needs Improvement,66.67,1,Low Resource Activity,57.48,Medium
+STU0272,65.35,Moderate,33.33,2,Low Resource Activity,57.33,Medium
+STU0180,45.75,Needs Improvement,0.0,3,Moderate Resource Activity,57.12,Medium
+STU0241,65.93,Moderate,33.33,2,Low Resource Activity,57.04,Medium
+STU0070,66.19,Moderate,33.33,2,Low Resource Activity,56.91,Medium
+STU0313,66.28,Moderate,33.33,2,Low Resource Activity,56.86,Medium
+STU0194,46.44,Needs Improvement,66.67,1,Low Resource Activity,56.78,Medium
+STU0159,67.06,Moderate,33.33,2,Low Resource Activity,56.47,Medium
+STU0255,47.29,Needs Improvement,66.67,1,Low Resource Activity,56.35,Medium
+STU0434,48.53,Needs Improvement,0.0,3,Moderate Resource Activity,55.74,Medium
+STU0286,69.3,Moderate,33.33,2,Low Resource Activity,55.35,Medium
+STU0154,49.42,Needs Improvement,0.0,3,Moderate Resource Activity,55.29,Medium
+STU0125,50.53,Moderate,0.0,3,Moderate Resource Activity,54.74,Medium
+STU0355,50.65,Moderate,0.0,3,Moderate Resource Activity,54.68,Medium
+STU0388,50.74,Moderate,0.0,3,Moderate Resource Activity,54.63,Medium
+STU0456,51.33,Moderate,0.0,3,High Resource Activity,54.34,Medium
+STU0233,51.56,Moderate,66.67,1,Low Resource Activity,54.22,Medium
+STU0113,52.5,Moderate,0.0,3,Moderate Resource Activity,53.75,Medium
+STU0489,73.15,Moderate,33.33,2,Low Resource Activity,53.43,Medium
+STU0477,53.22,Moderate,66.67,1,Low Resource Activity,53.39,Medium
+STU0192,73.88,Moderate,33.33,2,Low Resource Activity,53.06,Medium
+STU0482,54.63,Moderate,0.0,3,Moderate Resource Activity,52.68,Medium
+STU0229,54.72,Moderate,66.67,1,Low Resource Activity,52.64,Medium
+STU0479,54.74,Moderate,66.67,1,Low Resource Activity,52.63,Medium
+STU0110,54.83,Moderate,0.0,3,Moderate Resource Activity,52.58,Medium
+STU0325,54.95,Moderate,66.67,1,Low Resource Activity,52.52,Medium
+STU0168,55.29,Moderate,66.67,1,Low Resource Activity,52.35,Medium
+STU0005,55.84,Moderate,0.0,3,High Resource Activity,52.08,Medium
+STU0318,56.32,Moderate,66.67,1,Low Resource Activity,51.84,Medium
+STU0426,56.82,Moderate,0.0,3,Moderate Resource Activity,51.59,Medium
+STU0347,56.92,Moderate,66.67,1,Low Resource Activity,51.54,Medium
+STU0015,57.14,Moderate,0.0,3,Moderate Resource Activity,51.43,Medium
+STU0395,57.23,Moderate,66.67,1,Low Resource Activity,51.38,Medium
+STU0265,57.38,Moderate,66.67,1,Low Resource Activity,51.31,Medium
+STU0020,58.3,Moderate,0.0,3,Moderate Resource Activity,50.85,Medium
+STU0455,58.91,Moderate,0.0,3,High Resource Activity,50.54,Medium
+STU0390,59.6,Moderate,66.67,1,Low Resource Activity,50.2,Medium
+STU0393,59.64,Moderate,0.0,3,Moderate Resource Activity,50.18,Medium
+STU0239,60.41,Moderate,66.67,1,Low Resource Activity,49.79,Medium
+STU0220,60.52,Moderate,0.0,3,Moderate Resource Activity,49.74,Medium
+STU0018,61.08,Moderate,0.0,3,Moderate Resource Activity,49.46,Medium
+STU0253,61.32,Moderate,66.67,1,Low Resource Activity,49.34,Medium
+STU0107,61.93,Moderate,66.67,1,Low Resource Activity,49.03,Medium
+STU0230,61.93,Moderate,66.67,1,Low Resource Activity,49.03,Medium
+STU0202,62.14,Moderate,0.0,3,Moderate Resource Activity,48.93,Medium
+STU0381,62.21,Moderate,0.0,3,High Resource Activity,48.9,Medium
+STU0067,62.23,Moderate,0.0,3,Moderate Resource Activity,48.89,Medium
+STU0156,42.36,Needs Improvement,33.33,2,High Resource Activity,48.82,Medium
+STU0200,42.56,Needs Improvement,33.33,2,Moderate Resource Activity,48.72,Medium
+STU0284,63.47,Moderate,66.67,1,Low Resource Activity,48.26,Medium
+STU0495,43.75,Needs Improvement,33.33,2,Moderate Resource Activity,48.13,Medium
+STU0336,64.08,Moderate,66.67,1,Low Resource Activity,47.96,Medium
+STU0039,64.13,Moderate,0.0,3,Moderate Resource Activity,47.94,Medium
+STU0222,64.31,Moderate,66.67,1,Low Resource Activity,47.84,Medium
+STU0108,64.33,Moderate,66.67,1,Low Resource Activity,47.83,Medium
+STU0218,44.43,Needs Improvement,33.33,2,Moderate Resource Activity,47.79,Medium
+STU0232,64.68,Moderate,66.67,1,Low Resource Activity,47.66,Medium
+STU0458,64.82,Moderate,0.0,3,Moderate Resource Activity,47.59,Medium
+STU0274,64.85,Moderate,66.67,1,Low Resource Activity,47.57,Medium
+STU0471,65.12,Moderate,66.67,1,Low Resource Activity,47.44,Medium
+STU0091,45.14,Needs Improvement,33.33,2,High Resource Activity,47.43,Medium
+STU0157,65.37,Moderate,0.0,3,Moderate Resource Activity,47.32,Medium
+STU0004,65.4,Moderate,0.0,3,Moderate Resource Activity,47.3,Medium
+STU0063,45.51,Needs Improvement,33.33,2,Moderate Resource Activity,47.25,Medium
+STU0001,65.68,Moderate,0.0,3,Moderate Resource Activity,47.16,Medium
+STU0103,65.7,Moderate,66.67,1,Low Resource Activity,47.15,Medium
+STU0463,45.81,Needs Improvement,33.33,2,Moderate Resource Activity,47.1,Medium
+STU0105,45.91,Needs Improvement,33.33,2,Moderate Resource Activity,47.05,Medium
+STU0478,66.16,Moderate,0.0,3,Moderate Resource Activity,46.92,Medium
+STU0024,46.95,Needs Improvement,33.33,2,Moderate Resource Activity,46.53,Medium
+STU0442,47.11,Needs Improvement,33.33,2,High Resource Activity,46.45,Medium
+STU0196,47.33,Needs Improvement,33.33,2,Moderate Resource Activity,46.34,Medium
+STU0158,67.54,Moderate,0.0,3,Moderate Resource Activity,46.23,Medium
+STU0069,67.59,Moderate,0.0,3,Moderate Resource Activity,46.2,Medium
+STU0173,47.65,Needs Improvement,33.33,2,Moderate Resource Activity,46.18,Medium
+STU0223,47.77,Needs Improvement,33.33,2,Moderate Resource Activity,46.12,Medium
+STU0102,67.8,Moderate,0.0,3,Moderate Resource Activity,46.1,Medium
+STU0356,48.11,Needs Improvement,33.33,2,Moderate Resource Activity,45.95,Medium
+STU0260,68.5,Moderate,0.0,3,Moderate Resource Activity,45.75,Medium
+STU0234,49.73,Needs Improvement,33.33,2,Moderate Resource Activity,45.14,Medium
+STU0326,49.91,Needs Improvement,33.33,2,High Resource Activity,45.05,Medium
+STU0071,50.09,Moderate,33.33,2,Moderate Resource Activity,44.96,Medium
+STU0003,50.37,Moderate,33.33,2,Moderate Resource Activity,44.82,Medium
+STU0294,50.42,Moderate,33.33,2,Moderate Resource Activity,44.79,Medium
+STU0035,70.54,Moderate,0.0,3,Moderate Resource Activity,44.73,Medium
+STU0270,50.74,Moderate,33.33,2,Moderate Resource Activity,44.63,Medium
+STU0377,70.94,Moderate,66.67,1,Low Resource Activity,44.53,Medium
+STU0092,51.21,Moderate,33.33,2,Moderate Resource Activity,44.4,Medium
+STU0191,51.24,Moderate,33.33,2,Moderate Resource Activity,44.38,Medium
+STU0288,51.56,Moderate,33.33,2,Moderate Resource Activity,44.22,Medium
+STU0498,51.84,Moderate,33.33,2,Moderate Resource Activity,44.08,Medium
+STU0467,51.95,Moderate,33.33,2,Moderate Resource Activity,44.03,Medium
+STU0450,51.94,Moderate,33.33,2,Moderate Resource Activity,44.03,Medium
+STU0213,52.43,Moderate,33.33,2,Moderate Resource Activity,43.79,Medium
+STU0104,52.84,Moderate,33.33,2,Moderate Resource Activity,43.58,Medium
+STU0046,52.93,Moderate,33.33,2,Moderate Resource Activity,43.54,Medium
+STU0319,53.04,Moderate,33.33,2,Moderate Resource Activity,43.48,Medium
+STU0044,53.1,Moderate,33.33,2,High Resource Activity,43.45,Medium
+STU0203,53.12,Moderate,33.33,2,Moderate Resource Activity,43.44,Medium
+STU0451,53.16,Moderate,33.33,2,High Resource Activity,43.42,Medium
+STU0449,53.27,Moderate,33.33,2,High Resource Activity,43.37,Medium
+STU0059,53.28,Moderate,33.33,2,High Resource Activity,43.36,Medium
+STU0012,53.99,Moderate,33.33,2,High Resource Activity,43.01,Medium
+STU0136,54.21,Moderate,33.33,2,Moderate Resource Activity,42.9,Medium
+STU0120,54.76,Moderate,33.33,2,High Resource Activity,42.62,Medium
+STU0417,54.8,Moderate,33.33,2,Moderate Resource Activity,42.6,Medium
+STU0257,54.94,Moderate,33.33,2,High Resource Activity,42.53,Medium
+STU0413,55.04,Moderate,33.33,2,Moderate Resource Activity,42.48,Medium
+STU0131,55.46,Moderate,33.33,2,Moderate Resource Activity,42.27,Medium
+STU0219,55.49,Moderate,33.33,2,Moderate Resource Activity,42.26,Medium
+STU0484,55.59,Moderate,33.33,2,Moderate Resource Activity,42.21,Medium
+STU0133,55.75,Moderate,33.33,2,Moderate Resource Activity,42.13,Medium
+STU0415,55.86,Moderate,33.33,2,Moderate Resource Activity,42.07,Medium
+STU0045,55.95,Moderate,33.33,2,Moderate Resource Activity,42.03,Medium
+STU0251,55.95,Moderate,33.33,2,Moderate Resource Activity,42.03,Medium
+STU0266,56.0,Moderate,33.33,2,Moderate Resource Activity,42.0,Medium
+STU0079,56.03,Moderate,33.33,2,High Resource Activity,41.99,Medium
+STU0309,56.25,Moderate,33.33,2,High Resource Activity,41.88,Medium
+STU0167,56.25,Moderate,33.33,2,Moderate Resource Activity,41.88,Medium
+STU0126,56.42,Moderate,33.33,2,High Resource Activity,41.79,Medium
+STU0111,56.51,Moderate,33.33,2,Moderate Resource Activity,41.75,Medium
+STU0499,56.54,Moderate,33.33,2,High Resource Activity,41.73,Medium
+STU0375,56.6,Moderate,100.0,0,Low Resource Activity,41.7,Medium
+STU0186,56.64,Moderate,33.33,2,Moderate Resource Activity,41.68,Medium
+STU0363,56.77,Moderate,33.33,2,Moderate Resource Activity,41.62,Medium
+STU0031,56.78,Moderate,33.33,2,Moderate Resource Activity,41.61,Medium
+STU0281,56.8,Moderate,100.0,0,Low Resource Activity,41.6,Medium
+STU0008,56.86,Moderate,33.33,2,Moderate Resource Activity,41.57,Medium
+STU0296,56.97,Moderate,33.33,2,High Resource Activity,41.52,Medium
+STU0324,57.05,Moderate,33.33,2,Moderate Resource Activity,41.48,Medium
+STU0178,57.07,Moderate,33.33,2,High Resource Activity,41.47,Medium
+STU0490,57.22,Moderate,33.33,2,Moderate Resource Activity,41.39,Medium
+STU0245,57.24,Moderate,33.33,2,Moderate Resource Activity,41.38,Medium
+STU0185,57.27,Moderate,33.33,2,Moderate Resource Activity,41.37,Medium
+STU0244,57.35,Moderate,33.33,2,Moderate Resource Activity,41.33,Medium
+STU0340,57.47,Moderate,33.33,2,Moderate Resource Activity,41.27,Medium
+STU0224,57.51,Moderate,33.33,2,Moderate Resource Activity,41.25,Medium
+STU0496,57.81,Moderate,33.33,2,Moderate Resource Activity,41.1,Medium
+STU0459,58.01,Moderate,33.33,2,Moderate Resource Activity,41.0,Medium
+STU0042,58.12,Moderate,33.33,2,High Resource Activity,40.94,Medium
+STU0027,58.6,Moderate,33.33,2,Moderate Resource Activity,40.7,Medium
+STU0460,58.84,Moderate,33.33,2,Moderate Resource Activity,40.58,Medium
+STU0100,58.96,Moderate,33.33,2,High Resource Activity,40.52,Medium
+STU0394,59.09,Moderate,33.33,2,Moderate Resource Activity,40.46,Medium
+STU0032,59.92,Moderate,33.33,2,High Resource Activity,40.04,Medium
+STU0121,59.98,Moderate,33.33,2,Moderate Resource Activity,40.01,Medium
+STU0034,60.01,Moderate,33.33,2,High Resource Activity,40.0,Medium
+STU0256,60.3,Moderate,33.33,2,Moderate Resource Activity,39.85,Medium
+STU0238,60.35,Moderate,33.33,2,Moderate Resource Activity,39.83,Medium
+STU0383,60.59,Moderate,33.33,2,Moderate Resource Activity,39.71,Medium
+STU0115,60.58,Moderate,33.33,2,Moderate Resource Activity,39.71,Medium
+STU0097,60.85,Moderate,33.33,2,Moderate Resource Activity,39.58,Medium
+STU0263,61.22,Moderate,33.33,2,High Resource Activity,39.39,Medium
+STU0389,61.32,Moderate,100.0,0,Low Resource Activity,39.34,Medium
+STU0444,61.48,Moderate,33.33,2,Moderate Resource Activity,39.26,Medium
+STU0317,61.59,Moderate,33.33,2,Moderate Resource Activity,39.21,Medium
+STU0276,61.63,Moderate,33.33,2,High Resource Activity,39.19,Medium
+STU0036,61.94,Moderate,33.33,2,Moderate Resource Activity,39.03,Medium
+STU0360,62.0,Moderate,33.33,2,Moderate Resource Activity,39.0,Medium
+STU0298,62.14,Moderate,100.0,0,Low Resource Activity,38.93,Medium
+STU0461,62.23,Moderate,33.33,2,Moderate Resource Activity,38.89,Medium
+STU0073,62.54,Moderate,33.33,2,Moderate Resource Activity,38.73,Medium
+STU0145,62.57,Moderate,33.33,2,Moderate Resource Activity,38.72,Medium
+STU0437,62.62,Moderate,33.33,2,Moderate Resource Activity,38.69,Medium
+STU0374,62.81,Moderate,33.33,2,High Resource Activity,38.6,Medium
+STU0290,62.95,Moderate,33.33,2,Moderate Resource Activity,38.53,Medium
+STU0085,63.16,Moderate,33.33,2,Moderate Resource Activity,38.42,Medium
+STU0406,63.43,Moderate,33.33,2,High Resource Activity,38.29,Medium
+STU0023,63.45,Moderate,33.33,2,High Resource Activity,38.28,Medium
+STU0485,63.81,Moderate,33.33,2,Moderate Resource Activity,38.1,Medium
+STU0119,83.81,High,66.67,1,Low Resource Activity,38.09,Medium
+STU0065,63.86,Moderate,33.33,2,Moderate Resource Activity,38.07,Medium
+STU0090,63.9,Moderate,33.33,2,Moderate Resource Activity,38.05,Medium
+STU0055,63.91,Moderate,33.33,2,High Resource Activity,38.05,Medium
+STU0491,64.04,Moderate,33.33,2,Moderate Resource Activity,37.98,Medium
+STU0361,64.35,Moderate,33.33,2,High Resource Activity,37.83,Medium
+STU0410,64.56,Moderate,33.33,2,Moderate Resource Activity,37.72,Medium
+STU0404,64.6,Moderate,100.0,0,Low Resource Activity,37.7,Medium
+STU0096,64.65,Moderate,33.33,2,Moderate Resource Activity,37.68,Medium
+STU0308,44.65,Needs Improvement,66.67,1,Moderate Resource Activity,37.67,Medium
+STU0328,64.66,Moderate,33.33,2,Moderate Resource Activity,37.67,Medium
+STU0401,64.7,Moderate,33.33,2,Moderate Resource Activity,37.65,Medium
+STU0227,64.95,Moderate,33.33,2,High Resource Activity,37.53,Medium
+STU0452,44.96,Needs Improvement,66.67,1,High Resource Activity,37.52,Medium
+STU0048,64.98,Moderate,33.33,2,High Resource Activity,37.51,Medium
+STU0138,65.07,Moderate,33.33,2,High Resource Activity,37.47,Medium
+STU0209,65.32,Moderate,33.33,2,Moderate Resource Activity,37.34,Medium
+STU0021,65.68,Moderate,33.33,2,Moderate Resource Activity,37.16,Medium
+STU0211,45.78,Needs Improvement,66.67,1,High Resource Activity,37.11,Medium
+STU0465,45.97,Needs Improvement,66.67,1,High Resource Activity,37.01,Medium
+STU0365,66.08,Moderate,33.33,2,Moderate Resource Activity,36.96,Medium
+STU0022,66.33,Moderate,33.33,2,Moderate Resource Activity,36.84,Medium
+STU0118,66.45,Moderate,33.33,2,Moderate Resource Activity,36.78,Medium
+STU0428,66.77,Moderate,33.33,2,Moderate Resource Activity,36.62,Medium
+STU0291,46.84,Needs Improvement,66.67,1,Moderate Resource Activity,36.58,Medium
+STU0500,46.9,Needs Improvement,66.67,1,High Resource Activity,36.55,Medium
+STU0169,47.19,Needs Improvement,66.67,1,High Resource Activity,36.4,Medium
+STU0493,67.54,Moderate,33.33,2,High Resource Activity,36.23,Medium
+STU0418,67.69,Moderate,33.33,2,Moderate Resource Activity,36.16,Medium
+STU0052,67.7,Moderate,33.33,2,Moderate Resource Activity,36.15,Medium
+STU0305,47.86,Needs Improvement,66.67,1,High Resource Activity,36.07,Medium
+STU0432,68.17,Moderate,33.33,2,High Resource Activity,35.92,Medium
+STU0051,68.19,Moderate,33.33,2,Moderate Resource Activity,35.91,Medium
+STU0025,68.26,Moderate,33.33,2,Moderate Resource Activity,35.87,Medium
+STU0155,48.53,Needs Improvement,66.67,1,Moderate Resource Activity,35.73,Medium
+STU0082,49.02,Needs Improvement,66.67,1,Moderate Resource Activity,35.49,Medium
+STU0380,69.03,Moderate,33.33,2,Moderate Resource Activity,35.49,Medium
+STU0061,69.05,Moderate,33.33,2,High Resource Activity,35.48,Medium
+STU0332,49.16,Needs Improvement,66.67,1,Moderate Resource Activity,35.42,Medium
+STU0074,49.58,Needs Improvement,66.67,1,Moderate Resource Activity,35.21,Medium
+STU0058,69.61,Moderate,33.33,2,Moderate Resource Activity,35.2,Medium
+STU0049,49.87,Needs Improvement,66.67,1,Moderate Resource Activity,35.06,Medium
+STU0352,49.98,Needs Improvement,66.67,1,Moderate Resource Activity,35.01,Medium
+STU0175,50.05,Moderate,66.67,1,High Resource Activity,34.97,Medium
+STU0472,50.28,Moderate,66.67,1,Moderate Resource Activity,34.86,Medium
+STU0177,50.42,Moderate,66.67,1,Moderate Resource Activity,34.79,Medium
+STU0163,50.47,Moderate,66.67,1,Moderate Resource Activity,34.76,Medium
+STU0019,50.5,Moderate,66.67,1,Moderate Resource Activity,34.75,Medium
+STU0033,50.66,Moderate,66.67,1,Moderate Resource Activity,34.67,Medium
+STU0278,50.76,Moderate,66.67,1,High Resource Activity,34.62,Medium
+STU0481,50.91,Moderate,66.67,1,High Resource Activity,34.54,Medium
+STU0302,51.17,Moderate,66.67,1,High Resource Activity,34.41,Medium
+STU0353,51.43,Moderate,66.67,1,High Resource Activity,34.28,Medium
+STU0128,51.67,Moderate,66.67,1,Moderate Resource Activity,34.16,Medium
+STU0454,52.23,Moderate,66.67,1,Moderate Resource Activity,33.88,Medium
+STU0013,52.45,Moderate,66.67,1,Moderate Resource Activity,33.77,Medium
+STU0411,52.48,Moderate,66.67,1,Moderate Resource Activity,33.76,Medium
+STU0497,52.49,Moderate,66.67,1,Moderate Resource Activity,33.75,Medium
+STU0062,52.58,Moderate,66.67,1,Moderate Resource Activity,33.71,Medium
+STU0089,52.65,Moderate,66.67,1,High Resource Activity,33.67,Medium
+STU0237,72.71,Moderate,33.33,2,High Resource Activity,33.65,Medium
+STU0487,52.86,Moderate,66.67,1,Moderate Resource Activity,33.57,Medium
+STU0342,72.95,Moderate,33.33,2,High Resource Activity,33.53,Medium
+STU0080,53.09,Moderate,66.67,1,High Resource Activity,33.45,Medium
+STU0335,53.28,Moderate,66.67,1,High Resource Activity,33.36,Medium
+STU0247,53.39,Moderate,66.67,1,Moderate Resource Activity,33.3,Medium
+STU0327,53.84,Moderate,66.67,1,Moderate Resource Activity,33.08,Medium
+STU0160,53.96,Moderate,66.67,1,Moderate Resource Activity,33.02,Medium
+STU0285,54.02,Moderate,66.67,1,Moderate Resource Activity,32.99,Medium
+STU0448,54.05,Moderate,66.67,1,Moderate Resource Activity,32.97,Medium
+STU0215,54.19,Moderate,66.67,1,Moderate Resource Activity,32.9,Medium
+STU0217,54.31,Moderate,66.67,1,High Resource Activity,32.84,Medium
+STU0014,54.64,Moderate,66.67,1,High Resource Activity,32.68,Medium
+STU0346,54.73,Moderate,66.67,1,Moderate Resource Activity,32.63,Medium
+STU0311,74.76,Moderate,33.33,2,High Resource Activity,32.62,Medium
+STU0028,54.86,Moderate,66.67,1,Moderate Resource Activity,32.57,Medium
+STU0354,54.97,Moderate,66.67,1,Moderate Resource Activity,32.51,Medium
+STU0054,75.16,High,33.33,2,Moderate Resource Activity,32.42,Medium
+STU0488,55.22,Moderate,66.67,1,Moderate Resource Activity,32.39,Medium
+STU0334,75.82,High,33.33,2,High Resource Activity,32.09,Medium
+STU0083,55.98,Moderate,66.67,1,High Resource Activity,32.01,Medium
+STU0248,55.98,Moderate,66.67,1,Moderate Resource Activity,32.01,Medium
+STU0385,55.99,Moderate,66.67,1,Moderate Resource Activity,32.0,Medium
+STU0152,55.99,Moderate,66.67,1,High Resource Activity,32.0,Medium
+STU0453,56.08,Moderate,66.67,1,High Resource Activity,31.96,Medium
+STU0072,56.16,Moderate,66.67,1,High Resource Activity,31.92,Medium
+STU0249,56.17,Moderate,66.67,1,High Resource Activity,31.91,Medium
+STU0330,56.29,Moderate,66.67,1,Moderate Resource Activity,31.85,Medium
+STU0304,56.43,Moderate,66.67,1,High Resource Activity,31.78,Medium
+STU0236,56.45,Moderate,66.67,1,High Resource Activity,31.77,Medium
+STU0081,56.68,Moderate,66.67,1,Moderate Resource Activity,31.66,Medium
+STU0436,56.79,Moderate,66.67,1,Moderate Resource Activity,31.6,Medium
+STU0171,57.39,Moderate,66.67,1,Moderate Resource Activity,31.3,Medium
+STU0109,57.46,Moderate,66.67,1,Moderate Resource Activity,31.27,Medium
+STU0007,57.49,Moderate,66.67,1,High Resource Activity,31.25,Medium
+STU0026,57.58,Moderate,66.67,1,High Resource Activity,31.21,Medium
+STU0208,57.69,Moderate,66.67,1,High Resource Activity,31.15,Medium
+STU0084,57.98,Moderate,66.67,1,High Resource Activity,31.01,Medium
+STU0250,57.97,Moderate,66.67,1,High Resource Activity,31.01,Medium
+STU0077,58.04,Moderate,66.67,1,Moderate Resource Activity,30.98,Medium
+STU0427,58.1,Moderate,66.67,1,Moderate Resource Activity,30.95,Medium
+STU0212,58.3,Moderate,66.67,1,High Resource Activity,30.85,Medium
+STU0433,58.4,Moderate,66.67,1,High Resource Activity,30.8,Medium
+STU0368,58.71,Moderate,66.67,1,Moderate Resource Activity,30.64,Medium
+STU0060,58.77,Moderate,66.67,1,Moderate Resource Activity,30.61,Medium
+STU0462,58.8,Moderate,66.67,1,High Resource Activity,30.6,Medium
+STU0468,58.81,Moderate,66.67,1,Moderate Resource Activity,30.59,Medium
+STU0343,59.17,Moderate,66.67,1,Moderate Resource Activity,30.41,Medium
+STU0312,59.31,Moderate,66.67,1,High Resource Activity,30.34,Medium
+STU0153,59.42,Moderate,66.67,1,Moderate Resource Activity,30.29,Medium
+STU0011,59.45,Moderate,66.67,1,Moderate Resource Activity,30.27,Medium
+STU0474,59.61,Moderate,66.67,1,Moderate Resource Activity,30.19,Medium
+STU0205,59.61,Moderate,66.67,1,Moderate Resource Activity,30.19,Medium
+STU0184,59.65,Moderate,66.67,1,High Resource Activity,30.17,Medium
+STU0252,59.75,Moderate,66.67,1,Moderate Resource Activity,30.12,Medium
+STU0010,59.9,Moderate,66.67,1,High Resource Activity,30.05,Medium
+STU0429,59.96,Moderate,66.67,1,Moderate Resource Activity,30.02,Medium
+STU0441,59.96,Moderate,66.67,1,High Resource Activity,30.02,Medium
+STU0088,60.01,Moderate,66.67,1,Moderate Resource Activity,29.99,Low
+STU0464,60.02,Moderate,66.67,1,Moderate Resource Activity,29.99,Low
+STU0370,60.21,Moderate,66.67,1,Moderate Resource Activity,29.89,Low
+STU0421,60.32,Moderate,66.67,1,Moderate Resource Activity,29.84,Low
+STU0002,60.33,Moderate,66.67,1,High Resource Activity,29.83,Low
+STU0099,60.43,Moderate,66.67,1,High Resource Activity,29.78,Low
+STU0114,60.6,Moderate,66.67,1,Moderate Resource Activity,29.7,Low
+STU0409,60.79,Moderate,66.67,1,High Resource Activity,29.6,Low
+STU0043,61.0,Moderate,66.67,1,Moderate Resource Activity,29.5,Low
+STU0470,61.01,Moderate,66.67,1,High Resource Activity,29.49,Low
+STU0076,61.08,Moderate,66.67,1,Moderate Resource Activity,29.46,Low
+STU0384,61.16,Moderate,66.67,1,Moderate Resource Activity,29.42,Low
+STU0172,61.18,Moderate,66.67,1,High Resource Activity,29.41,Low
+STU0339,61.27,Moderate,66.67,1,Moderate Resource Activity,29.36,Low
+STU0094,61.29,Moderate,66.67,1,High Resource Activity,29.35,Low
+STU0064,61.46,Moderate,66.67,1,Moderate Resource Activity,29.27,Low
+STU0362,61.6,Moderate,66.67,1,Moderate Resource Activity,29.2,Low
+STU0316,61.73,Moderate,66.67,1,High Resource Activity,29.13,Low
+STU0435,61.8,Moderate,66.67,1,High Resource Activity,29.1,Low
+STU0132,61.89,Moderate,66.67,1,Moderate Resource Activity,29.05,Low
+STU0424,61.89,Moderate,66.67,1,Moderate Resource Activity,29.05,Low
+STU0483,61.92,Moderate,66.67,1,Moderate Resource Activity,29.04,Low
+STU0333,62.28,Moderate,66.67,1,High Resource Activity,28.86,Low
+STU0254,62.34,Moderate,66.67,1,High Resource Activity,28.83,Low
+STU0419,62.49,Moderate,66.67,1,Moderate Resource Activity,28.75,Low
+STU0181,62.54,Moderate,66.67,1,High Resource Activity,28.73,Low
+STU0486,62.65,Moderate,66.67,1,Moderate Resource Activity,28.67,Low
+STU0141,62.86,Moderate,66.67,1,Moderate Resource Activity,28.57,Low
+STU0009,63.22,Moderate,66.67,1,Moderate Resource Activity,28.39,Low
+STU0299,63.36,Moderate,66.67,1,Moderate Resource Activity,28.32,Low
+STU0271,63.66,Moderate,66.67,1,Moderate Resource Activity,28.17,Low
+STU0391,64.05,Moderate,66.67,1,High Resource Activity,27.97,Low
+STU0235,64.09,Moderate,66.67,1,Moderate Resource Activity,27.95,Low
+STU0197,64.09,Moderate,66.67,1,Moderate Resource Activity,27.95,Low
+STU0315,64.35,Moderate,66.67,1,Moderate Resource Activity,27.82,Low
+STU0259,64.37,Moderate,66.67,1,High Resource Activity,27.81,Low
+STU0293,65.49,Moderate,66.67,1,High Resource Activity,27.25,Low
+STU0006,65.61,Moderate,66.67,1,High Resource Activity,27.19,Low
+STU0146,66.08,Moderate,66.67,1,High Resource Activity,26.96,Low
+STU0494,66.25,Moderate,66.67,1,Moderate Resource Activity,26.87,Low
+STU0416,66.51,Moderate,66.67,1,High Resource Activity,26.74,Low
+STU0182,66.62,Moderate,66.67,1,Moderate Resource Activity,26.69,Low
+STU0283,66.86,Moderate,66.67,1,High Resource Activity,26.57,Low
+STU0261,66.89,Moderate,66.67,1,High Resource Activity,26.55,Low
+STU0127,67.05,Moderate,66.67,1,Moderate Resource Activity,26.47,Low
+STU0135,67.3,Moderate,66.67,1,Moderate Resource Activity,26.35,Low
+STU0106,67.47,Moderate,66.67,1,High Resource Activity,26.26,Low
+STU0216,67.64,Moderate,66.67,1,Moderate Resource Activity,26.18,Low
+STU0210,67.77,Moderate,66.67,1,Moderate Resource Activity,26.11,Low
+STU0376,68.12,Moderate,66.67,1,High Resource Activity,25.94,Low
+STU0358,68.58,Moderate,66.67,1,Moderate Resource Activity,25.71,Low
+STU0047,48.94,Needs Improvement,100.0,0,High Resource Activity,25.53,Low
+STU0322,69.11,Moderate,66.67,1,Moderate Resource Activity,25.44,Low
+STU0124,49.29,Needs Improvement,100.0,0,High Resource Activity,25.36,Low
+STU0320,69.73,Moderate,66.67,1,High Resource Activity,25.13,Low
+STU0221,50.48,Moderate,100.0,0,High Resource Activity,24.76,Low
+STU0228,50.54,Moderate,100.0,0,High Resource Activity,24.73,Low
+STU0142,50.58,Moderate,100.0,0,High Resource Activity,24.71,Low
+STU0337,51.45,Moderate,100.0,0,Moderate Resource Activity,24.28,Low
+STU0440,52.52,Moderate,100.0,0,High Resource Activity,23.74,Low
+STU0231,52.72,Moderate,100.0,0,High Resource Activity,23.64,Low
+STU0242,52.89,Moderate,100.0,0,Moderate Resource Activity,23.56,Low
+STU0314,53.28,Moderate,100.0,0,High Resource Activity,23.36,Low
+STU0258,53.59,Moderate,100.0,0,High Resource Activity,23.2,Low
+STU0226,53.91,Moderate,100.0,0,Moderate Resource Activity,23.04,Low
+STU0397,74.3,Moderate,66.67,1,Moderate Resource Activity,22.85,Low
+STU0017,54.77,Moderate,100.0,0,High Resource Activity,22.62,Low
+STU0289,74.94,Moderate,66.67,1,Moderate Resource Activity,22.53,Low
+STU0269,55.13,Moderate,100.0,0,High Resource Activity,22.44,Low
+STU0195,75.39,High,66.67,1,High Resource Activity,22.3,Low
+STU0041,55.63,Moderate,100.0,0,High Resource Activity,22.18,Low
+STU0056,55.84,Moderate,100.0,0,Moderate Resource Activity,22.08,Low
+STU0301,56.04,Moderate,100.0,0,Moderate Resource Activity,21.98,Low
+STU0378,56.31,Moderate,100.0,0,Moderate Resource Activity,21.84,Low
+STU0329,56.37,Moderate,100.0,0,High Resource Activity,21.82,Low
+STU0292,76.42,High,66.67,1,Moderate Resource Activity,21.79,Low
+STU0466,57.0,Moderate,100.0,0,High Resource Activity,21.5,Low
+STU0402,58.24,Moderate,100.0,0,Moderate Resource Activity,20.88,Low
+STU0137,58.45,Moderate,100.0,0,High Resource Activity,20.78,Low
+STU0112,58.51,Moderate,100.0,0,High Resource Activity,20.74,Low
+STU0366,58.69,Moderate,100.0,0,High Resource Activity,20.66,Low
+STU0151,58.81,Moderate,100.0,0,Moderate Resource Activity,20.6,Low
+STU0188,59.2,Moderate,100.0,0,High Resource Activity,20.4,Low
+STU0303,59.86,Moderate,100.0,0,Moderate Resource Activity,20.07,Low
+STU0190,59.9,Moderate,100.0,0,High Resource Activity,20.05,Low
+STU0143,60.0,Moderate,100.0,0,High Resource Activity,20.0,Low
+STU0166,60.27,Moderate,100.0,0,High Resource Activity,19.86,Low
+STU0183,60.39,Moderate,100.0,0,Moderate Resource Activity,19.8,Low
+STU0040,60.52,Moderate,100.0,0,Moderate Resource Activity,19.74,Low
+STU0264,61.01,Moderate,100.0,0,Moderate Resource Activity,19.5,Low
+STU0295,61.09,Moderate,100.0,0,High Resource Activity,19.45,Low
+STU0446,61.16,Moderate,100.0,0,Moderate Resource Activity,19.42,Low
+STU0016,61.26,Moderate,100.0,0,High Resource Activity,19.37,Low
+STU0357,61.54,Moderate,100.0,0,Moderate Resource Activity,19.23,Low
+STU0095,62.56,Moderate,100.0,0,Moderate Resource Activity,18.72,Low
+STU0162,63.12,Moderate,100.0,0,Moderate Resource Activity,18.44,Low
+STU0176,63.56,Moderate,100.0,0,Moderate Resource Activity,18.22,Low
+STU0430,63.78,Moderate,100.0,0,Moderate Resource Activity,18.11,Low
+STU0273,63.84,Moderate,100.0,0,High Resource Activity,18.08,Low
+STU0443,63.99,Moderate,100.0,0,High Resource Activity,18.0,Low
+STU0134,64.26,Moderate,100.0,0,High Resource Activity,17.87,Low
+STU0475,64.62,Moderate,100.0,0,High Resource Activity,17.69,Low
+STU0414,64.95,Moderate,100.0,0,Moderate Resource Activity,17.52,Low
+STU0214,65.69,Moderate,100.0,0,Moderate Resource Activity,17.16,Low
+STU0148,66.05,Moderate,100.0,0,Moderate Resource Activity,16.98,Low
+STU0199,67.02,Moderate,100.0,0,High Resource Activity,16.49,Low
+STU0349,67.41,Moderate,100.0,0,High Resource Activity,16.3,Low
+STU0098,67.87,Moderate,100.0,0,Moderate Resource Activity,16.06,Low
+STU0123,68.26,Moderate,100.0,0,High Resource Activity,15.87,Low
+STU0280,72.98,Moderate,100.0,0,Moderate Resource Activity,13.51,Low
+STU0469,73.44,Moderate,100.0,0,High Resource Activity,13.28,Low
+STU0447,82.33,High,100.0,0,Moderate Resource Activity,8.84,Low
