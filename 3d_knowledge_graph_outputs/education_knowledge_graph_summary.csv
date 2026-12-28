@@ -1,0 +1,10 @@
+Metric,Value
+graph_name,Education Knowledge Graph
+visualization,Interactive 3D
+node_count,521
+edge_count,2016
+node_types,"{'Student': 500, 'Course': 5, 'LearningResource': 8, 'Skill': 8}"
+relationships,"{'ENROLLED_IN': 500, 'ACCESSES': 1485, 'COVERS': 15, 'SUPPORTS': 16}"
+average_degree,7.7389635316698655
+connected_components,1
+average_degree_centrality,0.014882622176288203

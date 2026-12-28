@@ -1,0 +1,10 @@
+Metric,Value
+total_nodes,521
+total_edges,2016
+node_types,"{'Student': 500, 'Course': 5, 'LearningResource': 8, 'Skill': 8}"
+relationships,"{'ENROLLED_IN': 500, 'ACCESSES': 1485, 'COVERS': 15, 'SUPPORTS': 16}"
+connected_components,1
+average_degree,7.7389635316698655
+community_count,6
+average_degree_centrality,0.014882622176288203
+average_pagerank,0.0019193857965451068
